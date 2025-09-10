@@ -3,18 +3,20 @@
   <metadata>
     <id>DirectoryWatcherLite</id>
     <version>1.0.0</version>
-    <authors>Azimzada</authors>
+    <authors>MrAzimzadeh</authors>
     <license type="expression">MIT</license>
     <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
     <description>A simplified wrapper around FileSystemWatcher for easy directory monitoring with debouncing support.</description>
     <tags>FileSystemWatcher Directory Monitoring Files Watcher</tags>
-    <repository type="git" />
+    <repository type="git" url="https://github.com/MrAzimzadeh/Azimzada-DirectoryWatcherLite" commit="4b382f96ec9a9289587f566dddbf45a9692b5edf" />
     <dependencies>
-      <group targetFramework="net7.0" />
+      <group targetFramework=".NETStandard2.0" />
     </dependencies>
   </metadata>
   <files>
-    <file src="C:\Users\LENOVO\Desktop\MyLib\Azimzada.FileSystemWatcher\DirectoryWatcherLite\bin\Release\net7.0\DirectoryWatcherLite.dll" target="lib\net7.0\DirectoryWatcherLite.dll" />
-    <file src="C:\Users\LENOVO\Desktop\MyLib\Azimzada.FileSystemWatcher\DirectoryWatcherLite\bin\Release\net7.0\DirectoryWatcherLite.xml" target="lib\net7.0\DirectoryWatcherLite.xml" />
+    <file src="C:\Users\LENOVO\Desktop\MyLib\Azimzada.FileSystemWatcher\DirectoryWatcherLite\bin\Release\netstandard2.0\DirectoryWatcherLite.dll" target="lib\netstandard2.0\DirectoryWatcherLite.dll" />
+    <file src="C:\Users\LENOVO\Desktop\MyLib\Azimzada.FileSystemWatcher\DirectoryWatcherLite\bin\Release\netstandard2.0\DirectoryWatcherLite.xml" target="lib\netstandard2.0\DirectoryWatcherLite.xml" />
+    <file src="C:\Users\LENOVO\Desktop\MyLib\Azimzada.FileSystemWatcher\DirectoryWatcherLite\README.md" target="\README.md" />
   </files>
 </package>

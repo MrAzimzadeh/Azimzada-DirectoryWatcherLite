@@ -2,24 +2,24 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-  <LangVersion>8.0</LangVersion>
-
+    <LangVersion>10.0</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>DirectoryWatcherLite</PackageId>
     <Version>1.0.0</Version>
-  <Authors>MrAzimzadeh</Authors>
+    <Authors>MrAzimzadeh</Authors>
     <Company>Azimzada</Company>
-  <RepositoryUrl>https://github.com/MrAzimzadeh/Azimzada-DirectoryWatcherLite</RepositoryUrl>
-    
+    <RepositoryUrl>https://github.com/MrAzimzadeh/Azimzada-DirectoryWatcherLite</RepositoryUrl>
     <Description>A simplified wrapper around FileSystemWatcher for easy directory monitoring with debouncing support.</Description>
     <PackageTags>FileSystemWatcher;Directory;Monitoring;Files;Watcher</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-  <PackageLicenseFile>LICENSE</PackageLicenseFile>
-  <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+
 </Project>
-
-

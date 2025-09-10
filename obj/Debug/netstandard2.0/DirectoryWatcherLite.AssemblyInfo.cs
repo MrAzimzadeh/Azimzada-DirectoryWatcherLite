@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyDescriptionAttribute(("A simplified wrapper around FileSystemWatcher for easy directory monitoring with " +
     "debouncing support."))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b382f96ec9a9289587f566dddbf45a9692b5edf")]
 [assembly: System.Reflection.AssemblyProductAttribute("DirectoryWatcherLite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DirectoryWatcherLite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

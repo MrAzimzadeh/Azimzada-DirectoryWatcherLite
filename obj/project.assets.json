@@ -186,11 +186,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\DirectoryWatcherLite.csproj",
+      "projectUniqueName": "C:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\DirectoryWatcherLite.csproj",
       "projectName": "DirectoryWatcherLite",
-      "projectPath": "c:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\DirectoryWatcherLite.csproj",
+      "projectPath": "C:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\DirectoryWatcherLite.csproj",
       "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\obj\\",
+      "outputPath": "C:\\Users\\LENOVO\\Desktop\\MyLib\\Azimzada.FileSystemWatcher\\DirectoryWatcherLite\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
