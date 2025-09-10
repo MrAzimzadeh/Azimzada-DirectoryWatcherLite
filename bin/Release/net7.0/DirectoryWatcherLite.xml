@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DirectoryWatcherLite</name>
+    </assembly>
+    <members>
+        <member name="T:DirectoryWatcherLite.DirectoryWatcher">
+            <summary>
+            A simplified wrapper around FileSystemWatcher that provides debounced file system monitoring.
+            </summary>
+        </member>
+        <member name="E:DirectoryWatcherLite.DirectoryWatcher.FileChanged">
+            <summary>
+            Event that is raised when a file is changed, created, deleted, or renamed in the monitored directory.
+            </summary>
+        </member>
+        <member name="M:DirectoryWatcherLite.DirectoryWatcher.#ctor(System.String,System.String,System.Int32)">
+            <summary>
+            Initializes a new instance of the DirectoryWatcher class.
+            </summary>
+            <param name="path">The directory to monitor for changes.</param>
+            <param name="filter">The file type filter (e.g. "*.txt"). Default is "*.*" for all files.</param>
+            <param name="debounceMilliseconds">Time in milliseconds to wait before raising another event for the same file. Default is 100ms.</param>
+            <exception cref="T:System.ArgumentException">Thrown when path is null or empty.</exception>
+            <exception cref="T:System.IO.DirectoryNotFoundException">Thrown when the specified directory does not exist.</exception>
+        </member>
+        <member name="M:DirectoryWatcherLite.DirectoryWatcher.Start">
+            <summary>
+            Starts monitoring the directory for changes.
+            </summary>
+            <exception cref="T:System.ObjectDisposedException">Thrown when the DirectoryWatcher has been disposed.</exception>
+        </member>
+        <member name="M:DirectoryWatcherLite.DirectoryWatcher.Stop">
+            <summary>
+            Stops monitoring the directory for changes.
+            </summary>
+            <exception cref="T:System.ObjectDisposedException">Thrown when the DirectoryWatcher has been disposed.</exception>
+        </member>
+        <member name="M:DirectoryWatcherLite.DirectoryWatcher.Dispose">
+            <summary>
+            Disposes of the resources used by the DirectoryWatcher.
+            </summary>
+        </member>
+    </members>
+</doc>
